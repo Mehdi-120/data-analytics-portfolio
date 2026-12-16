@@ -1,0 +1,501 @@
+OrderID,OrderDate,CustomerID,Region,Category,Product,Quantity,UnitPrice,Discount,Revenue,Cost,Profit
+ORD-0001,11/24/2025,CUST-029,South,Electronics,Laptop,5,850,0,4250,3250,1000
+ORD-0002,2/22/2025,CUST-004,North,Electronics,Headphones,7,90,0,630,315,315
+ORD-0003,4/22/2025,CUST-084,West,Furniture,Office Chair,4,180,0.15,612,440,172
+ORD-0004,4/23/2025,CUST-090,West,Accessories,USB Hub,1,40,0,40,20,20
+ORD-0005,6/24/2025,CUST-014,North,Office Supplies,Pen Set,4,8,0,32,12,20
+ORD-0006,7/14/2025,CUST-034,North,Electronics,Wireless Mouse,6,28,0.1,151.2,72,79.2
+ORD-0007,8/24/2025,CUST-038,East,Electronics,Keyboard,2,55,0.1,99,56,43
+ORD-0008,10/23/2025,CUST-030,East,Furniture,Office Chair,1,180,0.15,153,110,43
+ORD-0009,2/10/2025,CUST-059,East,Furniture,Office Chair,7,180,0,1260,770,490
+ORD-0010,3/25/2025,CUST-035,North,Office Supplies,Printer Paper,4,25,0.15,85,56,29
+ORD-0011,11/8/2025,CUST-049,East,Furniture,Desk,3,320,0.05,912,660,252
+ORD-0012,11/24/2025,CUST-106,North,Furniture,Bookshelf,1,140,0,140,85,55
+ORD-0013,6/11/2025,CUST-117,East,Accessories,USB Hub,2,40,0,80,40,40
+ORD-0014,4/19/2025,CUST-034,South,Accessories,Phone Stand,8,18,0,144,56,88
+ORD-0015,5/7/2025,CUST-029,South,Office Supplies,Stapler,7,15,0,105,49,56
+ORD-0016,9/18/2025,CUST-020,South,Accessories,Backpack,1,60,0,60,32,28
+ORD-0017,12/15/2025,CUST-077,West,Accessories,Backpack,7,60,0.05,399,224,175
+ORD-0018,9/28/2025,CUST-114,East,Office Supplies,Notebook Pack,2,12,0.15,20.4,10,10.4
+ORD-0019,11/25/2025,CUST-021,West,Office Supplies,Notebook Pack,5,12,0.05,57,25,32
+ORD-0020,1/2/2025,CUST-039,South,Office Supplies,Pen Set,2,8,0.15,13.6,6,7.6
+ORD-0021,3/20/2025,CUST-042,West,Office Supplies,Pen Set,1,8,0.1,7.2,3,4.2
+ORD-0022,1/10/2025,CUST-008,South,Electronics,Wireless Mouse,5,28,0,140,60,80
+ORD-0023,10/18/2025,CUST-098,South,Electronics,Laptop,8,850,0,6800,5200,1600
+ORD-0024,3/7/2025,CUST-112,West,Accessories,Water Bottle,5,22,0.1,99,45,54
+ORD-0025,4/19/2025,CUST-084,East,Furniture,Bookshelf,7,140,0.15,833,595,238
+ORD-0026,8/13/2025,CUST-009,East,Accessories,Backpack,4,60,0,240,128,112
+ORD-0027,1/11/2025,CUST-091,North,Furniture,Desk,1,320,0,320,220,100
+ORD-0028,4/28/2025,CUST-066,South,Electronics,Laptop,6,850,0,5100,3900,1200
+ORD-0029,5/23/2025,CUST-120,West,Accessories,Water Bottle,3,22,0.15,56.1,27,29.1
+ORD-0030,5/5/2025,CUST-013,West,Accessories,Phone Stand,4,18,0,72,28,44
+ORD-0031,7/1/2025,CUST-007,North,Accessories,Phone Stand,8,18,0.15,122.4,56,66.4
+ORD-0032,2/1/2025,CUST-025,South,Accessories,USB Hub,2,40,0,80,40,40
+ORD-0033,10/2/2025,CUST-036,West,Accessories,Water Bottle,7,22,0,154,63,91
+ORD-0034,5/8/2025,CUST-084,North,Electronics,Keyboard,2,55,0,110,56,54
+ORD-0035,2/17/2025,CUST-062,South,Furniture,Desk,7,320,0.05,2128,1540,588
+ORD-0036,7/25/2025,CUST-050,East,Electronics,Monitor,7,220,0,1540,1050,490
+ORD-0037,8/21/2025,CUST-025,East,Office Supplies,Stapler,8,15,0,120,56,64
+ORD-0038,4/22/2025,CUST-041,North,Electronics,Headphones,1,90,0.15,76.5,45,31.5
+ORD-0039,1/26/2025,CUST-011,South,Accessories,Water Bottle,1,22,0.1,19.8,9,10.8
+ORD-0040,2/5/2025,CUST-114,South,Electronics,Monitor,7,220,0,1540,1050,490
+ORD-0041,10/24/2025,CUST-085,East,Electronics,Headphones,2,90,0.05,171,90,81
+ORD-0042,5/14/2025,CUST-051,South,Furniture,Bookshelf,4,140,0,560,340,220
+ORD-0043,12/10/2025,CUST-002,West,Office Supplies,Stapler,6,15,0,90,42,48
+ORD-0044,11/15/2025,CUST-034,South,Electronics,Laptop,4,850,0.1,3060,2600,460
+ORD-0045,6/28/2025,CUST-021,West,Electronics,Monitor,6,220,0,1320,900,420
+ORD-0046,10/6/2025,CUST-014,South,Office Supplies,Notebook Pack,5,12,0.15,51,25,26
+ORD-0047,5/16/2025,CUST-037,South,Electronics,Laptop,3,850,0,2550,1950,600
+ORD-0048,6/25/2025,CUST-116,North,Furniture,Bookshelf,8,140,0,1120,680,440
+ORD-0049,2/17/2025,CUST-043,South,Accessories,USB Hub,1,40,0,40,20,20
+ORD-0050,11/23/2025,CUST-091,West,Office Supplies,Pen Set,8,8,0.1,57.6,24,33.6
+ORD-0051,10/15/2025,CUST-116,South,Electronics,Laptop,2,850,0.15,1445,1300,145
+ORD-0052,10/7/2025,CUST-017,North,Electronics,Wireless Mouse,3,28,0.05,79.8,36,43.8
+ORD-0053,6/7/2025,CUST-088,South,Office Supplies,Notebook Pack,6,12,0,72,30,42
+ORD-0054,12/8/2025,CUST-096,South,Electronics,Wireless Mouse,7,28,0.1,176.4,84,92.4
+ORD-0055,5/2/2025,CUST-023,East,Furniture,Desk,7,320,0,2240,1540,700
+ORD-0056,7/30/2025,CUST-014,West,Furniture,Bookshelf,3,140,0.15,357,255,102
+ORD-0057,1/20/2025,CUST-045,East,Accessories,Water Bottle,4,22,0.05,83.6,36,47.6
+ORD-0058,4/27/2025,CUST-043,East,Furniture,Office Chair,4,180,0.05,684,440,244
+ORD-0059,2/5/2025,CUST-108,East,Office Supplies,Printer Paper,7,25,0.15,148.75,98,50.75
+ORD-0060,1/15/2025,CUST-034,North,Electronics,Wireless Mouse,3,28,0.1,75.6,36,39.6
+ORD-0061,2/25/2025,CUST-078,North,Accessories,USB Hub,6,40,0.05,228,120,108
+ORD-0062,7/17/2025,CUST-056,North,Furniture,Bookshelf,1,140,0.15,119,85,34
+ORD-0063,9/24/2025,CUST-086,East,Furniture,Bookshelf,7,140,0,980,595,385
+ORD-0064,11/16/2025,CUST-040,West,Office Supplies,Notebook Pack,5,12,0.1,54,25,29
+ORD-0065,6/17/2025,CUST-054,West,Accessories,USB Hub,3,40,0,120,60,60
+ORD-0066,12/13/2025,CUST-107,North,Furniture,Bookshelf,7,140,0.1,882,595,287
+ORD-0067,6/5/2025,CUST-078,East,Office Supplies,Pen Set,7,8,0.1,50.4,21,29.4
+ORD-0068,8/27/2025,CUST-061,South,Accessories,Phone Stand,4,18,0.1,64.8,28,36.8
+ORD-0069,12/4/2025,CUST-105,South,Electronics,Wireless Mouse,6,28,0,168,72,96
+ORD-0070,12/11/2025,CUST-004,North,Office Supplies,Pen Set,4,8,0,32,12,20
+ORD-0071,5/6/2025,CUST-114,South,Accessories,Backpack,8,60,0.05,456,256,200
+ORD-0072,12/23/2025,CUST-019,North,Accessories,Phone Stand,7,18,0,126,49,77
+ORD-0073,2/24/2025,CUST-067,West,Accessories,Water Bottle,3,22,0.15,56.1,27,29.1
+ORD-0074,1/26/2025,CUST-103,West,Furniture,Office Chair,8,180,0,1440,880,560
+ORD-0075,12/8/2025,CUST-058,South,Office Supplies,Stapler,7,15,0.1,94.5,49,45.5
+ORD-0076,9/1/2025,CUST-036,West,Accessories,USB Hub,4,40,0.15,136,80,56
+ORD-0077,11/17/2025,CUST-092,East,Furniture,Bookshelf,8,140,0,1120,680,440
+ORD-0078,5/1/2025,CUST-011,South,Office Supplies,Printer Paper,6,25,0.1,135,84,51
+ORD-0079,3/19/2025,CUST-028,North,Furniture,Desk Lamp,3,35,0.15,89.25,54,35.25
+ORD-0080,8/1/2025,CUST-008,South,Accessories,USB Hub,8,40,0.05,304,160,144
+ORD-0081,8/4/2025,CUST-001,East,Accessories,Backpack,7,60,0.05,399,224,175
+ORD-0082,6/2/2025,CUST-029,East,Accessories,Phone Stand,4,18,0.05,68.4,28,40.4
+ORD-0083,8/12/2025,CUST-086,West,Accessories,Backpack,7,60,0,420,224,196
+ORD-0084,3/26/2025,CUST-076,North,Accessories,Water Bottle,1,22,0.05,20.9,9,11.9
+ORD-0085,2/12/2025,CUST-007,East,Accessories,Water Bottle,8,22,0,176,72,104
+ORD-0086,7/14/2025,CUST-044,West,Office Supplies,Pen Set,8,8,0,64,24,40
+ORD-0087,5/23/2025,CUST-003,North,Accessories,USB Hub,2,40,0.05,76,40,36
+ORD-0088,6/29/2025,CUST-032,South,Furniture,Office Chair,1,180,0,180,110,70
+ORD-0089,1/11/2025,CUST-086,North,Furniture,Desk,3,320,0.05,912,660,252
+ORD-0090,10/16/2025,CUST-022,North,Furniture,Desk Lamp,5,35,0,175,90,85
+ORD-0091,3/25/2025,CUST-074,West,Office Supplies,Notebook Pack,1,12,0,12,5,7
+ORD-0092,7/23/2025,CUST-090,East,Furniture,Office Chair,4,180,0,720,440,280
+ORD-0093,12/17/2025,CUST-069,West,Electronics,Headphones,1,90,0,90,45,45
+ORD-0094,12/5/2025,CUST-109,West,Office Supplies,Notebook Pack,6,12,0,72,30,42
+ORD-0095,9/8/2025,CUST-115,West,Electronics,Keyboard,6,55,0.15,280.5,168,112.5
+ORD-0096,12/29/2025,CUST-067,East,Furniture,Desk Lamp,3,35,0.15,89.25,54,35.25
+ORD-0097,11/12/2025,CUST-076,East,Accessories,Phone Stand,7,18,0.15,107.1,49,58.1
+ORD-0098,6/15/2025,CUST-032,West,Furniture,Office Chair,5,180,0.05,855,550,305
+ORD-0099,10/19/2025,CUST-109,East,Accessories,USB Hub,1,40,0.05,38,20,18
+ORD-0100,4/4/2025,CUST-044,East,Accessories,Water Bottle,6,22,0,132,54,78
+ORD-0101,11/2/2025,CUST-031,West,Office Supplies,Notebook Pack,4,12,0,48,20,28
+ORD-0102,9/8/2025,CUST-102,North,Furniture,Desk Lamp,8,35,0.05,266,144,122
+ORD-0103,2/17/2025,CUST-032,East,Office Supplies,Pen Set,7,8,0.15,47.6,21,26.6
+ORD-0104,12/6/2025,CUST-096,East,Office Supplies,Stapler,6,15,0.05,85.5,42,43.5
+ORD-0105,6/30/2025,CUST-030,North,Accessories,USB Hub,5,40,0,200,100,100
+ORD-0106,4/9/2025,CUST-028,West,Office Supplies,Notebook Pack,3,12,0,36,15,21
+ORD-0107,5/22/2025,CUST-030,East,Office Supplies,Notebook Pack,4,12,0,48,20,28
+ORD-0108,4/2/2025,CUST-006,North,Office Supplies,Notebook Pack,3,12,0,36,15,21
+ORD-0109,10/11/2025,CUST-112,North,Office Supplies,Pen Set,8,8,0,64,24,40
+ORD-0110,10/21/2025,CUST-044,South,Office Supplies,Stapler,8,15,0.05,114,56,58
+ORD-0111,1/27/2025,CUST-052,West,Office Supplies,Stapler,2,15,0,30,14,16
+ORD-0112,2/7/2025,CUST-039,North,Electronics,Monitor,3,220,0.1,594,450,144
+ORD-0113,5/8/2025,CUST-077,South,Electronics,Headphones,7,90,0.1,567,315,252
+ORD-0114,9/25/2025,CUST-111,West,Accessories,Phone Stand,8,18,0,144,56,88
+ORD-0115,6/6/2025,CUST-081,South,Electronics,Headphones,2,90,0,180,90,90
+ORD-0116,5/16/2025,CUST-071,North,Electronics,Monitor,4,220,0,880,600,280
+ORD-0117,3/22/2025,CUST-077,West,Electronics,Keyboard,8,55,0.15,374,224,150
+ORD-0118,5/30/2025,CUST-037,West,Electronics,Monitor,5,220,0.15,935,750,185
+ORD-0119,2/6/2025,CUST-015,South,Furniture,Bookshelf,4,140,0.05,532,340,192
+ORD-0120,11/28/2025,CUST-008,South,Furniture,Bookshelf,3,140,0,420,255,165
+ORD-0121,6/7/2025,CUST-089,East,Office Supplies,Stapler,2,15,0.05,28.5,14,14.5
+ORD-0122,12/25/2025,CUST-011,North,Accessories,USB Hub,8,40,0.05,304,160,144
+ORD-0123,8/10/2025,CUST-030,North,Office Supplies,Printer Paper,1,25,0,25,14,11
+ORD-0124,12/11/2025,CUST-067,West,Office Supplies,Notebook Pack,3,12,0.05,34.2,15,19.2
+ORD-0125,5/23/2025,CUST-061,East,Furniture,Desk Lamp,8,35,0,280,144,136
+ORD-0126,7/29/2025,CUST-043,West,Office Supplies,Printer Paper,2,25,0,50,28,22
+ORD-0127,12/22/2025,CUST-005,West,Accessories,USB Hub,7,40,0.1,252,140,112
+ORD-0128,2/15/2025,CUST-099,West,Office Supplies,Printer Paper,6,25,0,150,84,66
+ORD-0129,9/21/2025,CUST-007,South,Electronics,Headphones,8,90,0.05,684,360,324
+ORD-0130,9/23/2025,CUST-027,East,Office Supplies,Stapler,8,15,0,120,56,64
+ORD-0131,10/9/2025,CUST-063,North,Furniture,Bookshelf,8,140,0.15,952,680,272
+ORD-0132,1/15/2025,CUST-002,West,Furniture,Desk,5,320,0.1,1440,1100,340
+ORD-0133,2/17/2025,CUST-083,South,Furniture,Office Chair,8,180,0,1440,880,560
+ORD-0134,9/13/2025,CUST-061,South,Office Supplies,Printer Paper,7,25,0.05,166.25,98,68.25
+ORD-0135,8/22/2025,CUST-066,South,Furniture,Desk Lamp,4,35,0.1,126,72,54
+ORD-0136,2/5/2025,CUST-035,North,Office Supplies,Stapler,6,15,0.1,81,42,39
+ORD-0137,5/25/2025,CUST-069,West,Office Supplies,Stapler,3,15,0.05,42.75,21,21.75
+ORD-0138,6/26/2025,CUST-112,South,Office Supplies,Stapler,8,15,0,120,56,64
+ORD-0139,12/24/2025,CUST-006,East,Furniture,Desk Lamp,4,35,0.05,133,72,61
+ORD-0140,8/31/2025,CUST-005,South,Accessories,Phone Stand,3,18,0.05,51.3,21,30.3
+ORD-0141,9/15/2025,CUST-068,West,Office Supplies,Notebook Pack,8,12,0,96,40,56
+ORD-0142,1/8/2025,CUST-061,East,Furniture,Desk Lamp,3,35,0,105,54,51
+ORD-0143,6/23/2025,CUST-110,West,Accessories,Backpack,6,60,0.15,306,192,114
+ORD-0144,6/12/2025,CUST-081,East,Accessories,Backpack,2,60,0,120,64,56
+ORD-0145,4/27/2025,CUST-091,North,Electronics,Keyboard,2,55,0.15,93.5,56,37.5
+ORD-0146,8/16/2025,CUST-042,North,Furniture,Bookshelf,1,140,0,140,85,55
+ORD-0147,5/31/2025,CUST-032,West,Office Supplies,Printer Paper,7,25,0,175,98,77
+ORD-0148,10/17/2025,CUST-079,West,Furniture,Desk,3,320,0,960,660,300
+ORD-0149,11/14/2025,CUST-060,East,Furniture,Desk Lamp,3,35,0,105,54,51
+ORD-0150,8/24/2025,CUST-087,South,Office Supplies,Notebook Pack,8,12,0,96,40,56
+ORD-0151,2/7/2025,CUST-055,East,Accessories,USB Hub,5,40,0.15,170,100,70
+ORD-0152,8/22/2025,CUST-014,South,Office Supplies,Pen Set,7,8,0.05,53.2,21,32.2
+ORD-0153,7/15/2025,CUST-107,West,Office Supplies,Printer Paper,5,25,0,125,70,55
+ORD-0154,5/21/2025,CUST-096,West,Electronics,Headphones,1,90,0.1,81,45,36
+ORD-0155,5/27/2025,CUST-025,East,Furniture,Bookshelf,4,140,0.15,476,340,136
+ORD-0156,12/14/2025,CUST-101,West,Furniture,Office Chair,1,180,0,180,110,70
+ORD-0157,1/18/2025,CUST-042,West,Office Supplies,Pen Set,2,8,0,16,6,10
+ORD-0158,3/31/2025,CUST-065,East,Furniture,Desk,6,320,0.1,1728,1320,408
+ORD-0159,3/26/2025,CUST-112,East,Office Supplies,Stapler,5,15,0.15,63.75,35,28.75
+ORD-0160,2/28/2025,CUST-111,West,Accessories,Backpack,3,60,0,180,96,84
+ORD-0161,10/13/2025,CUST-034,North,Office Supplies,Notebook Pack,7,12,0,84,35,49
+ORD-0162,8/21/2025,CUST-048,North,Office Supplies,Printer Paper,7,25,0.15,148.75,98,50.75
+ORD-0163,12/12/2025,CUST-114,East,Furniture,Desk Lamp,1,35,0.1,31.5,18,13.5
+ORD-0164,11/9/2025,CUST-039,West,Furniture,Office Chair,8,180,0.15,1224,880,344
+ORD-0165,3/1/2025,CUST-064,North,Furniture,Office Chair,1,180,0,180,110,70
+ORD-0166,2/19/2025,CUST-048,West,Furniture,Desk,7,320,0.05,2128,1540,588
+ORD-0167,10/28/2025,CUST-079,West,Furniture,Desk Lamp,2,35,0.05,66.5,36,30.5
+ORD-0168,5/24/2025,CUST-057,South,Electronics,Wireless Mouse,4,28,0.05,106.4,48,58.4
+ORD-0169,7/5/2025,CUST-051,East,Electronics,Wireless Mouse,6,28,0,168,72,96
+ORD-0170,4/8/2025,CUST-028,North,Electronics,Keyboard,2,55,0.15,93.5,56,37.5
+ORD-0171,1/26/2025,CUST-027,North,Office Supplies,Pen Set,3,8,0.1,21.6,9,12.6
+ORD-0172,10/11/2025,CUST-100,South,Furniture,Desk,4,320,0,1280,880,400
+ORD-0173,11/2/2025,CUST-070,East,Electronics,Wireless Mouse,3,28,0,84,36,48
+ORD-0174,3/31/2025,CUST-046,South,Electronics,Laptop,3,850,0,2550,1950,600
+ORD-0175,10/29/2025,CUST-007,South,Office Supplies,Notebook Pack,3,12,0,36,15,21
+ORD-0176,8/4/2025,CUST-100,East,Electronics,Laptop,8,850,0.05,6460,5200,1260
+ORD-0177,9/20/2025,CUST-006,East,Electronics,Keyboard,4,55,0.1,198,112,86
+ORD-0178,8/23/2025,CUST-055,North,Electronics,Laptop,8,850,0.05,6460,5200,1260
+ORD-0179,9/9/2025,CUST-078,South,Accessories,Backpack,2,60,0,120,64,56
+ORD-0180,2/3/2025,CUST-077,East,Furniture,Bookshelf,6,140,0.05,798,510,288
+ORD-0181,8/21/2025,CUST-084,South,Accessories,Backpack,2,60,0.15,102,64,38
+ORD-0182,8/9/2025,CUST-106,West,Accessories,Water Bottle,7,22,0,154,63,91
+ORD-0183,7/24/2025,CUST-041,East,Accessories,Backpack,6,60,0.05,342,192,150
+ORD-0184,7/11/2025,CUST-107,North,Furniture,Desk Lamp,2,35,0,70,36,34
+ORD-0185,2/17/2025,CUST-072,North,Accessories,Backpack,6,60,0,360,192,168
+ORD-0186,10/28/2025,CUST-112,West,Office Supplies,Notebook Pack,7,12,0,84,35,49
+ORD-0187,1/27/2025,CUST-074,South,Office Supplies,Printer Paper,6,25,0,150,84,66
+ORD-0188,3/21/2025,CUST-109,East,Accessories,Water Bottle,2,22,0,44,18,26
+ORD-0189,2/28/2025,CUST-099,North,Office Supplies,Pen Set,7,8,0.1,50.4,21,29.4
+ORD-0190,11/8/2025,CUST-090,East,Office Supplies,Notebook Pack,3,12,0,36,15,21
+ORD-0191,6/23/2025,CUST-073,West,Office Supplies,Notebook Pack,3,12,0,36,15,21
+ORD-0192,2/5/2025,CUST-068,South,Furniture,Office Chair,2,180,0.15,306,220,86
+ORD-0193,7/12/2025,CUST-048,East,Accessories,Phone Stand,6,18,0,108,42,66
+ORD-0194,6/16/2025,CUST-097,North,Electronics,Laptop,3,850,0,2550,1950,600
+ORD-0195,12/12/2025,CUST-055,West,Electronics,Wireless Mouse,8,28,0.15,190.4,96,94.4
+ORD-0196,11/7/2025,CUST-097,North,Accessories,Phone Stand,5,18,0,90,35,55
+ORD-0197,6/26/2025,CUST-087,West,Accessories,Backpack,5,60,0.15,255,160,95
+ORD-0198,9/27/2025,CUST-077,North,Office Supplies,Notebook Pack,4,12,0.05,45.6,20,25.6
+ORD-0199,1/4/2025,CUST-098,East,Furniture,Bookshelf,4,140,0,560,340,220
+ORD-0200,5/29/2025,CUST-096,West,Office Supplies,Notebook Pack,1,12,0.05,11.4,5,6.4
+ORD-0201,3/31/2025,CUST-072,East,Furniture,Desk Lamp,4,35,0.1,126,72,54
+ORD-0202,2/6/2025,CUST-059,North,Accessories,Backpack,7,60,0,420,224,196
+ORD-0203,6/10/2025,CUST-015,West,Accessories,Phone Stand,7,18,0,126,49,77
+ORD-0204,1/11/2025,CUST-118,East,Office Supplies,Pen Set,8,8,0.15,54.4,24,30.4
+ORD-0205,2/15/2025,CUST-076,West,Accessories,Backpack,4,60,0.05,228,128,100
+ORD-0206,9/26/2025,CUST-044,South,Electronics,Keyboard,5,55,0.15,233.75,140,93.75
+ORD-0207,6/20/2025,CUST-066,South,Furniture,Office Chair,2,180,0.1,324,220,104
+ORD-0208,6/28/2025,CUST-019,East,Office Supplies,Pen Set,4,8,0,32,12,20
+ORD-0209,4/12/2025,CUST-099,West,Furniture,Desk,2,320,0,640,440,200
+ORD-0210,8/26/2025,CUST-057,North,Accessories,USB Hub,6,40,0,240,120,120
+ORD-0211,8/29/2025,CUST-008,East,Accessories,USB Hub,5,40,0.1,180,100,80
+ORD-0212,9/17/2025,CUST-005,North,Electronics,Wireless Mouse,8,28,0.05,212.8,96,116.8
+ORD-0213,7/8/2025,CUST-077,West,Office Supplies,Notebook Pack,2,12,0.1,21.6,10,11.6
+ORD-0214,8/25/2025,CUST-078,West,Electronics,Keyboard,4,55,0,220,112,108
+ORD-0215,9/14/2025,CUST-104,East,Furniture,Office Chair,8,180,0,1440,880,560
+ORD-0216,2/13/2025,CUST-057,West,Furniture,Office Chair,4,180,0.15,612,440,172
+ORD-0217,9/26/2025,CUST-050,West,Furniture,Bookshelf,6,140,0,840,510,330
+ORD-0218,6/23/2025,CUST-013,West,Electronics,Wireless Mouse,2,28,0,56,24,32
+ORD-0219,5/26/2025,CUST-075,South,Office Supplies,Pen Set,6,8,0,48,18,30
+ORD-0220,6/29/2025,CUST-091,North,Office Supplies,Stapler,3,15,0.1,40.5,21,19.5
+ORD-0221,6/8/2025,CUST-090,North,Accessories,USB Hub,3,40,0.15,102,60,42
+ORD-0222,11/27/2025,CUST-040,South,Accessories,USB Hub,1,40,0,40,20,20
+ORD-0223,4/20/2025,CUST-018,South,Office Supplies,Stapler,4,15,0,60,28,32
+ORD-0224,2/9/2025,CUST-044,South,Office Supplies,Notebook Pack,1,12,0.15,10.2,5,5.2
+ORD-0225,11/2/2025,CUST-107,South,Accessories,Water Bottle,3,22,0,66,27,39
+ORD-0226,8/13/2025,CUST-093,South,Electronics,Keyboard,6,55,0.15,280.5,168,112.5
+ORD-0227,8/16/2025,CUST-031,East,Office Supplies,Stapler,4,15,0.1,54,28,26
+ORD-0228,8/29/2025,CUST-099,East,Furniture,Bookshelf,8,140,0.05,1064,680,384
+ORD-0229,7/15/2025,CUST-018,East,Accessories,Water Bottle,4,22,0.1,79.2,36,43.2
+ORD-0230,1/27/2025,CUST-109,North,Accessories,USB Hub,2,40,0.15,68,40,28
+ORD-0231,5/26/2025,CUST-116,South,Electronics,Monitor,5,220,0.05,1045,750,295
+ORD-0232,8/12/2025,CUST-120,North,Electronics,Monitor,8,220,0,1760,1200,560
+ORD-0233,8/1/2025,CUST-050,North,Electronics,Keyboard,6,55,0,330,168,162
+ORD-0234,7/11/2025,CUST-108,East,Furniture,Office Chair,6,180,0,1080,660,420
+ORD-0235,3/16/2025,CUST-090,South,Furniture,Office Chair,5,180,0.05,855,550,305
+ORD-0236,12/28/2025,CUST-003,East,Accessories,Phone Stand,1,18,0,18,7,11
+ORD-0237,4/21/2025,CUST-031,East,Furniture,Desk Lamp,2,35,0,70,36,34
+ORD-0238,3/4/2025,CUST-102,West,Electronics,Monitor,7,220,0.15,1309,1050,259
+ORD-0239,2/2/2025,CUST-066,South,Electronics,Keyboard,1,55,0.15,46.75,28,18.75
+ORD-0240,3/15/2025,CUST-046,South,Office Supplies,Stapler,1,15,0.1,13.5,7,6.5
+ORD-0241,10/20/2025,CUST-047,North,Accessories,Water Bottle,2,22,0.1,39.6,18,21.6
+ORD-0242,9/27/2025,CUST-082,West,Electronics,Keyboard,8,55,0,440,224,216
+ORD-0243,7/11/2025,CUST-045,South,Office Supplies,Notebook Pack,6,12,0,72,30,42
+ORD-0244,12/3/2025,CUST-006,East,Electronics,Headphones,6,90,0,540,270,270
+ORD-0245,10/7/2025,CUST-062,South,Office Supplies,Pen Set,8,8,0.15,54.4,24,30.4
+ORD-0246,3/11/2025,CUST-026,North,Electronics,Keyboard,1,55,0,55,28,27
+ORD-0247,4/13/2025,CUST-051,West,Electronics,Wireless Mouse,5,28,0.1,126,60,66
+ORD-0248,5/10/2025,CUST-111,North,Electronics,Monitor,5,220,0,1100,750,350
+ORD-0249,12/2/2025,CUST-056,West,Office Supplies,Printer Paper,2,25,0,50,28,22
+ORD-0250,8/14/2025,CUST-089,West,Accessories,USB Hub,3,40,0.05,114,60,54
+ORD-0251,7/8/2025,CUST-056,South,Office Supplies,Notebook Pack,7,12,0,84,35,49
+ORD-0252,10/7/2025,CUST-042,East,Office Supplies,Printer Paper,2,25,0,50,28,22
+ORD-0253,6/6/2025,CUST-057,East,Accessories,Phone Stand,3,18,0.15,45.9,21,24.9
+ORD-0254,8/17/2025,CUST-082,North,Electronics,Wireless Mouse,7,28,0,196,84,112
+ORD-0255,2/8/2025,CUST-019,West,Accessories,USB Hub,3,40,0,120,60,60
+ORD-0256,1/18/2025,CUST-047,East,Furniture,Office Chair,4,180,0.15,612,440,172
+ORD-0257,7/16/2025,CUST-058,East,Electronics,Headphones,3,90,0.15,229.5,135,94.5
+ORD-0258,7/10/2025,CUST-047,West,Accessories,Backpack,3,60,0.1,162,96,66
+ORD-0259,6/10/2025,CUST-095,South,Office Supplies,Pen Set,2,8,0,16,6,10
+ORD-0260,9/13/2025,CUST-091,West,Accessories,Backpack,5,60,0,300,160,140
+ORD-0261,4/20/2025,CUST-018,North,Office Supplies,Stapler,4,15,0,60,28,32
+ORD-0262,8/20/2025,CUST-109,East,Furniture,Desk Lamp,2,35,0.15,59.5,36,23.5
+ORD-0263,12/8/2025,CUST-109,South,Office Supplies,Notebook Pack,5,12,0,60,25,35
+ORD-0264,12/31/2025,CUST-026,South,Furniture,Bookshelf,4,140,0,560,340,220
+ORD-0265,5/2/2025,CUST-074,East,Accessories,Backpack,6,60,0.1,324,192,132
+ORD-0266,8/28/2025,CUST-051,West,Furniture,Office Chair,2,180,0,360,220,140
+ORD-0267,9/27/2025,CUST-041,North,Accessories,Phone Stand,2,18,0,36,14,22
+ORD-0268,8/19/2025,CUST-082,South,Accessories,USB Hub,3,40,0.1,108,60,48
+ORD-0269,3/8/2025,CUST-020,East,Accessories,Backpack,2,60,0.1,108,64,44
+ORD-0270,3/26/2025,CUST-067,East,Furniture,Bookshelf,4,140,0,560,340,220
+ORD-0271,2/10/2025,CUST-081,East,Office Supplies,Pen Set,5,8,0,40,15,25
+ORD-0272,11/11/2025,CUST-075,South,Electronics,Headphones,3,90,0.1,243,135,108
+ORD-0273,3/29/2025,CUST-006,East,Office Supplies,Notebook Pack,1,12,0,12,5,7
+ORD-0274,11/30/2025,CUST-114,East,Furniture,Desk Lamp,1,35,0.05,33.25,18,15.25
+ORD-0275,11/25/2025,CUST-052,East,Office Supplies,Stapler,4,15,0.15,51,28,23
+ORD-0276,8/21/2025,CUST-054,West,Electronics,Laptop,3,850,0.05,2422.5,1950,472.5
+ORD-0277,8/26/2025,CUST-111,East,Furniture,Bookshelf,3,140,0,420,255,165
+ORD-0278,6/26/2025,CUST-072,North,Accessories,Water Bottle,6,22,0.1,118.8,54,64.8
+ORD-0279,6/13/2025,CUST-058,South,Furniture,Desk Lamp,2,35,0,70,36,34
+ORD-0280,3/14/2025,CUST-111,West,Electronics,Laptop,5,850,0.05,4037.5,3250,787.5
+ORD-0281,5/8/2025,CUST-098,South,Furniture,Bookshelf,6,140,0,840,510,330
+ORD-0282,9/13/2025,CUST-003,North,Accessories,Phone Stand,5,18,0.05,85.5,35,50.5
+ORD-0283,7/21/2025,CUST-046,North,Accessories,Water Bottle,4,22,0.1,79.2,36,43.2
+ORD-0284,1/26/2025,CUST-069,North,Office Supplies,Stapler,8,15,0,120,56,64
+ORD-0285,2/25/2025,CUST-047,West,Accessories,Water Bottle,5,22,0.15,93.5,45,48.5
+ORD-0286,7/7/2025,CUST-072,South,Electronics,Keyboard,1,55,0.1,49.5,28,21.5
+ORD-0287,7/5/2025,CUST-058,East,Office Supplies,Notebook Pack,7,12,0.1,75.6,35,40.6
+ORD-0288,11/16/2025,CUST-048,East,Electronics,Monitor,2,220,0.05,418,300,118
+ORD-0289,10/13/2025,CUST-066,West,Office Supplies,Pen Set,4,8,0.1,28.8,12,16.8
+ORD-0290,9/14/2025,CUST-092,East,Electronics,Laptop,1,850,0,850,650,200
+ORD-0291,8/31/2025,CUST-120,East,Accessories,Water Bottle,3,22,0,66,27,39
+ORD-0292,3/25/2025,CUST-107,West,Accessories,USB Hub,6,40,0.1,216,120,96
+ORD-0293,12/29/2025,CUST-043,North,Office Supplies,Stapler,1,15,0,15,7,8
+ORD-0294,8/2/2025,CUST-084,South,Office Supplies,Notebook Pack,8,12,0,96,40,56
+ORD-0295,1/27/2025,CUST-106,South,Accessories,Water Bottle,7,22,0,154,63,91
+ORD-0296,1/17/2025,CUST-041,West,Electronics,Monitor,1,220,0.05,209,150,59
+ORD-0297,3/19/2025,CUST-100,West,Accessories,Water Bottle,7,22,0.1,138.6,63,75.6
+ORD-0298,2/1/2025,CUST-062,West,Furniture,Desk,6,320,0.15,1632,1320,312
+ORD-0299,6/10/2025,CUST-046,East,Furniture,Desk Lamp,6,35,0.1,189,108,81
+ORD-0300,11/9/2025,CUST-072,East,Accessories,Water Bottle,4,22,0,88,36,52
+ORD-0301,4/26/2025,CUST-091,West,Office Supplies,Printer Paper,4,25,0.15,85,56,29
+ORD-0302,6/12/2025,CUST-016,West,Accessories,USB Hub,5,40,0,200,100,100
+ORD-0303,7/22/2025,CUST-037,North,Office Supplies,Pen Set,5,8,0,40,15,25
+ORD-0304,6/27/2025,CUST-026,East,Accessories,USB Hub,8,40,0,320,160,160
+ORD-0305,10/15/2025,CUST-095,South,Office Supplies,Pen Set,2,8,0.1,14.4,6,8.4
+ORD-0306,5/5/2025,CUST-030,North,Electronics,Headphones,4,90,0.15,306,180,126
+ORD-0307,2/21/2025,CUST-088,South,Accessories,USB Hub,8,40,0,320,160,160
+ORD-0308,1/3/2025,CUST-084,South,Furniture,Desk Lamp,8,35,0.05,266,144,122
+ORD-0309,5/28/2025,CUST-084,South,Office Supplies,Printer Paper,1,25,0,25,14,11
+ORD-0310,10/1/2025,CUST-120,North,Electronics,Monitor,7,220,0,1540,1050,490
+ORD-0311,7/23/2025,CUST-002,East,Accessories,Water Bottle,5,22,0,110,45,65
+ORD-0312,10/18/2025,CUST-083,West,Electronics,Wireless Mouse,5,28,0.05,133,60,73
+ORD-0313,3/10/2025,CUST-043,South,Accessories,USB Hub,4,40,0,160,80,80
+ORD-0314,8/23/2025,CUST-044,East,Office Supplies,Pen Set,1,8,0.15,6.8,3,3.8
+ORD-0315,10/18/2025,CUST-066,East,Furniture,Desk,7,320,0.05,2128,1540,588
+ORD-0316,2/14/2025,CUST-062,East,Accessories,Backpack,3,60,0,180,96,84
+ORD-0317,5/8/2025,CUST-058,East,Electronics,Wireless Mouse,7,28,0,196,84,112
+ORD-0318,6/18/2025,CUST-047,South,Office Supplies,Notebook Pack,5,12,0.15,51,25,26
+ORD-0319,2/1/2025,CUST-052,East,Electronics,Keyboard,5,55,0,275,140,135
+ORD-0320,12/20/2025,CUST-029,South,Electronics,Wireless Mouse,6,28,0.1,151.2,72,79.2
+ORD-0321,3/10/2025,CUST-078,East,Accessories,Water Bottle,8,22,0.15,149.6,72,77.6
+ORD-0322,8/1/2025,CUST-097,North,Accessories,Water Bottle,4,22,0.15,74.8,36,38.8
+ORD-0323,9/27/2025,CUST-015,North,Accessories,USB Hub,2,40,0.1,72,40,32
+ORD-0324,10/8/2025,CUST-110,West,Furniture,Desk,3,320,0,960,660,300
+ORD-0325,3/1/2025,CUST-058,North,Furniture,Desk Lamp,2,35,0.1,63,36,27
+ORD-0326,8/21/2025,CUST-008,West,Furniture,Desk Lamp,8,35,0.1,252,144,108
+ORD-0327,12/11/2025,CUST-105,North,Office Supplies,Notebook Pack,7,12,0,84,35,49
+ORD-0328,4/22/2025,CUST-090,North,Electronics,Laptop,7,850,0,5950,4550,1400
+ORD-0329,10/5/2025,CUST-037,West,Electronics,Laptop,8,850,0,6800,5200,1600
+ORD-0330,4/3/2025,CUST-058,West,Furniture,Desk Lamp,6,35,0.05,199.5,108,91.5
+ORD-0331,7/12/2025,CUST-111,East,Electronics,Headphones,3,90,0.15,229.5,135,94.5
+ORD-0332,3/2/2025,CUST-029,North,Furniture,Desk Lamp,3,35,0.15,89.25,54,35.25
+ORD-0333,1/12/2025,CUST-049,South,Office Supplies,Stapler,7,15,0.1,94.5,49,45.5
+ORD-0334,5/7/2025,CUST-025,North,Accessories,USB Hub,3,40,0,120,60,60
+ORD-0335,1/17/2025,CUST-009,North,Accessories,Backpack,4,60,0,240,128,112
+ORD-0336,11/1/2025,CUST-095,North,Electronics,Keyboard,1,55,0,55,28,27
+ORD-0337,7/25/2025,CUST-018,East,Accessories,Water Bottle,4,22,0,88,36,52
+ORD-0338,4/30/2025,CUST-113,South,Office Supplies,Printer Paper,4,25,0,100,56,44
+ORD-0339,12/5/2025,CUST-008,South,Furniture,Desk Lamp,5,35,0,175,90,85
+ORD-0340,11/17/2025,CUST-083,West,Accessories,Phone Stand,1,18,0,18,7,11
+ORD-0341,9/26/2025,CUST-039,West,Office Supplies,Stapler,7,15,0,105,49,56
+ORD-0342,4/5/2025,CUST-110,South,Accessories,Water Bottle,4,22,0,88,36,52
+ORD-0343,8/26/2025,CUST-072,South,Electronics,Headphones,7,90,0.05,598.5,315,283.5
+ORD-0344,7/18/2025,CUST-083,North,Furniture,Bookshelf,4,140,0,560,340,220
+ORD-0345,8/19/2025,CUST-035,West,Office Supplies,Notebook Pack,4,12,0,48,20,28
+ORD-0346,12/11/2025,CUST-093,South,Electronics,Laptop,4,850,0.1,3060,2600,460
+ORD-0347,9/3/2025,CUST-028,South,Furniture,Bookshelf,5,140,0,700,425,275
+ORD-0348,3/2/2025,CUST-118,South,Accessories,Water Bottle,4,22,0.05,83.6,36,47.6
+ORD-0349,10/10/2025,CUST-069,East,Office Supplies,Printer Paper,7,25,0.05,166.25,98,68.25
+ORD-0350,6/7/2025,CUST-013,West,Office Supplies,Printer Paper,8,25,0.05,190,112,78
+ORD-0351,6/13/2025,CUST-006,South,Furniture,Bookshelf,6,140,0.05,798,510,288
+ORD-0352,3/16/2025,CUST-020,South,Electronics,Wireless Mouse,7,28,0,196,84,112
+ORD-0353,6/18/2025,CUST-071,East,Furniture,Desk Lamp,4,35,0.05,133,72,61
+ORD-0354,5/12/2025,CUST-094,East,Accessories,Phone Stand,8,18,0,144,56,88
+ORD-0355,3/28/2025,CUST-083,North,Furniture,Desk Lamp,3,35,0.1,94.5,54,40.5
+ORD-0356,9/26/2025,CUST-053,South,Electronics,Laptop,1,850,0,850,650,200
+ORD-0357,11/19/2025,CUST-028,West,Furniture,Office Chair,3,180,0,540,330,210
+ORD-0358,7/11/2025,CUST-063,North,Electronics,Headphones,8,90,0.15,612,360,252
+ORD-0359,1/4/2025,CUST-093,East,Accessories,Backpack,1,60,0.1,54,32,22
+ORD-0360,10/2/2025,CUST-014,North,Office Supplies,Notebook Pack,7,12,0,84,35,49
+ORD-0361,9/26/2025,CUST-068,East,Furniture,Desk,4,320,0.1,1152,880,272
+ORD-0362,7/1/2025,CUST-052,West,Office Supplies,Stapler,2,15,0,30,14,16
+ORD-0363,10/17/2025,CUST-106,North,Furniture,Desk,5,320,0.15,1360,1100,260
+ORD-0364,12/1/2025,CUST-049,West,Electronics,Laptop,7,850,0.05,5652.5,4550,1102.5
+ORD-0365,1/29/2025,CUST-109,West,Electronics,Monitor,2,220,0.05,418,300,118
+ORD-0366,11/27/2025,CUST-028,West,Office Supplies,Notebook Pack,1,12,0,12,5,7
+ORD-0367,5/19/2025,CUST-073,North,Electronics,Laptop,5,850,0.1,3825,3250,575
+ORD-0368,4/2/2025,CUST-019,West,Office Supplies,Notebook Pack,4,12,0.1,43.2,20,23.2
+ORD-0369,2/9/2025,CUST-107,West,Office Supplies,Pen Set,4,8,0.1,28.8,12,16.8
+ORD-0370,12/13/2025,CUST-093,North,Office Supplies,Stapler,3,15,0.15,38.25,21,17.25
+ORD-0371,9/14/2025,CUST-030,North,Office Supplies,Notebook Pack,2,12,0.05,22.8,10,12.8
+ORD-0372,6/24/2025,CUST-035,West,Accessories,USB Hub,1,40,0.15,34,20,14
+ORD-0373,9/9/2025,CUST-024,West,Furniture,Bookshelf,7,140,0.05,931,595,336
+ORD-0374,2/13/2025,CUST-035,South,Office Supplies,Pen Set,2,8,0,16,6,10
+ORD-0375,7/14/2025,CUST-014,North,Furniture,Desk Lamp,6,35,0,210,108,102
+ORD-0376,1/3/2025,CUST-014,South,Office Supplies,Stapler,6,15,0,90,42,48
+ORD-0377,2/14/2025,CUST-072,West,Furniture,Desk Lamp,8,35,0.1,252,144,108
+ORD-0378,2/22/2025,CUST-012,East,Electronics,Laptop,6,850,0.1,4590,3900,690
+ORD-0379,7/17/2025,CUST-100,North,Electronics,Wireless Mouse,7,28,0.05,186.2,84,102.2
+ORD-0380,10/14/2025,CUST-018,East,Furniture,Desk,7,320,0,2240,1540,700
+ORD-0381,6/4/2025,CUST-022,West,Office Supplies,Stapler,3,15,0,45,21,24
+ORD-0382,5/22/2025,CUST-047,East,Accessories,USB Hub,8,40,0,320,160,160
+ORD-0383,5/7/2025,CUST-018,East,Accessories,Water Bottle,8,22,0,176,72,104
+ORD-0384,1/4/2025,CUST-057,East,Accessories,USB Hub,7,40,0,280,140,140
+ORD-0385,8/9/2025,CUST-089,South,Furniture,Bookshelf,6,140,0.1,756,510,246
+ORD-0386,9/3/2025,CUST-038,West,Office Supplies,Pen Set,7,8,0,56,21,35
+ORD-0387,10/22/2025,CUST-105,West,Furniture,Bookshelf,7,140,0,980,595,385
+ORD-0388,7/6/2025,CUST-070,South,Electronics,Headphones,4,90,0.1,324,180,144
+ORD-0389,12/16/2025,CUST-103,East,Electronics,Keyboard,4,55,0.05,209,112,97
+ORD-0390,12/21/2025,CUST-082,East,Electronics,Keyboard,8,55,0,440,224,216
+ORD-0391,5/4/2025,CUST-010,West,Office Supplies,Pen Set,7,8,0.05,53.2,21,32.2
+ORD-0392,11/3/2025,CUST-005,East,Accessories,Phone Stand,7,18,0.1,113.4,49,64.4
+ORD-0393,12/26/2025,CUST-086,East,Electronics,Laptop,4,850,0.15,2890,2600,290
+ORD-0394,3/27/2025,CUST-102,West,Electronics,Headphones,7,90,0,630,315,315
+ORD-0395,2/24/2025,CUST-066,South,Electronics,Laptop,5,850,0,4250,3250,1000
+ORD-0396,8/17/2025,CUST-076,South,Office Supplies,Stapler,8,15,0.15,102,56,46
+ORD-0397,6/26/2025,CUST-054,North,Electronics,Keyboard,2,55,0,110,56,54
+ORD-0398,3/1/2025,CUST-059,South,Furniture,Bookshelf,5,140,0,700,425,275
+ORD-0399,9/24/2025,CUST-057,West,Accessories,USB Hub,8,40,0,320,160,160
+ORD-0400,6/13/2025,CUST-015,North,Electronics,Wireless Mouse,1,28,0.15,23.8,12,11.8
+ORD-0401,6/25/2025,CUST-023,South,Electronics,Monitor,4,220,0.1,792,600,192
+ORD-0402,6/19/2025,CUST-081,South,Accessories,Phone Stand,4,18,0.05,68.4,28,40.4
+ORD-0403,4/6/2025,CUST-079,South,Accessories,Phone Stand,1,18,0.15,15.3,7,8.3
+ORD-0404,8/19/2025,CUST-028,South,Accessories,Phone Stand,1,18,0.15,15.3,7,8.3
+ORD-0405,5/23/2025,CUST-024,East,Electronics,Headphones,2,90,0.1,162,90,72
+ORD-0406,6/16/2025,CUST-086,West,Furniture,Desk Lamp,2,35,0,70,36,34
+ORD-0407,9/28/2025,CUST-015,East,Office Supplies,Stapler,7,15,0.1,94.5,49,45.5
+ORD-0408,6/30/2025,CUST-076,North,Accessories,Water Bottle,5,22,0.1,99,45,54
+ORD-0409,12/11/2025,CUST-040,North,Furniture,Bookshelf,2,140,0,280,170,110
+ORD-0410,4/4/2025,CUST-077,South,Office Supplies,Pen Set,7,8,0.05,53.2,21,32.2
+ORD-0411,10/22/2025,CUST-082,South,Accessories,Phone Stand,3,18,0.05,51.3,21,30.3
+ORD-0412,10/12/2025,CUST-024,East,Furniture,Desk Lamp,5,35,0,175,90,85
+ORD-0413,8/19/2025,CUST-018,South,Electronics,Wireless Mouse,1,28,0.05,26.6,12,14.6
+ORD-0414,7/16/2025,CUST-091,West,Accessories,Phone Stand,8,18,0.05,136.8,56,80.8
+ORD-0415,9/8/2025,CUST-038,North,Furniture,Office Chair,1,180,0,180,110,70
+ORD-0416,5/21/2025,CUST-073,West,Furniture,Bookshelf,3,140,0.05,399,255,144
+ORD-0417,10/9/2025,CUST-100,East,Electronics,Headphones,2,90,0,180,90,90
+ORD-0418,10/5/2025,CUST-014,South,Electronics,Keyboard,4,55,0.05,209,112,97
+ORD-0419,6/2/2025,CUST-111,North,Electronics,Keyboard,5,55,0,275,140,135
+ORD-0420,8/13/2025,CUST-076,East,Electronics,Monitor,4,220,0.15,748,600,148
+ORD-0421,12/30/2025,CUST-105,South,Accessories,Water Bottle,3,22,0,66,27,39
+ORD-0422,1/31/2025,CUST-091,East,Office Supplies,Printer Paper,3,25,0,75,42,33
+ORD-0423,5/29/2025,CUST-118,North,Office Supplies,Notebook Pack,3,12,0.05,34.2,15,19.2
+ORD-0424,5/22/2025,CUST-092,East,Furniture,Desk,4,320,0,1280,880,400
+ORD-0425,5/7/2025,CUST-081,East,Accessories,Phone Stand,3,18,0.1,48.6,21,27.6
+ORD-0426,11/18/2025,CUST-082,North,Accessories,Phone Stand,8,18,0,144,56,88
+ORD-0427,7/26/2025,CUST-042,North,Office Supplies,Printer Paper,8,25,0.05,190,112,78
+ORD-0428,2/17/2025,CUST-051,South,Accessories,USB Hub,2,40,0.1,72,40,32
+ORD-0429,8/8/2025,CUST-107,East,Furniture,Desk Lamp,5,35,0,175,90,85
+ORD-0430,6/22/2025,CUST-098,North,Furniture,Desk Lamp,6,35,0.15,178.5,108,70.5
+ORD-0431,1/24/2025,CUST-119,South,Electronics,Keyboard,1,55,0,55,28,27
+ORD-0432,8/14/2025,CUST-089,South,Accessories,Backpack,7,60,0,420,224,196
+ORD-0433,11/29/2025,CUST-084,East,Office Supplies,Pen Set,5,8,0,40,15,25
+ORD-0434,5/9/2025,CUST-051,East,Electronics,Wireless Mouse,3,28,0,84,36,48
+ORD-0435,12/25/2025,CUST-013,North,Furniture,Desk Lamp,2,35,0.15,59.5,36,23.5
+ORD-0436,4/20/2025,CUST-029,West,Accessories,Backpack,3,60,0.1,162,96,66
+ORD-0437,1/5/2025,CUST-089,South,Electronics,Wireless Mouse,2,28,0.05,53.2,24,29.2
+ORD-0438,9/2/2025,CUST-094,North,Electronics,Monitor,7,220,0,1540,1050,490
+ORD-0439,2/22/2025,CUST-049,South,Office Supplies,Printer Paper,5,25,0,125,70,55
+ORD-0440,11/25/2025,CUST-084,South,Furniture,Office Chair,1,180,0.1,162,110,52
+ORD-0441,8/14/2025,CUST-079,West,Office Supplies,Pen Set,3,8,0.05,22.8,9,13.8
+ORD-0442,4/22/2025,CUST-076,West,Electronics,Laptop,3,850,0,2550,1950,600
+ORD-0443,6/29/2025,CUST-036,North,Accessories,USB Hub,3,40,0,120,60,60
+ORD-0444,5/8/2025,CUST-067,South,Office Supplies,Notebook Pack,5,12,0,60,25,35
+ORD-0445,7/20/2025,CUST-050,North,Office Supplies,Notebook Pack,4,12,0.05,45.6,20,25.6
+ORD-0446,5/4/2025,CUST-120,East,Accessories,Backpack,1,60,0,60,32,28
+ORD-0447,3/9/2025,CUST-088,South,Accessories,Phone Stand,6,18,0.1,97.2,42,55.2
+ORD-0448,8/30/2025,CUST-034,South,Electronics,Laptop,2,850,0,1700,1300,400
+ORD-0449,1/21/2025,CUST-092,West,Electronics,Keyboard,5,55,0.15,233.75,140,93.75
+ORD-0450,8/5/2025,CUST-011,East,Accessories,Backpack,3,60,0,180,96,84
+ORD-0451,2/10/2025,CUST-076,North,Furniture,Desk,6,320,0.05,1824,1320,504
+ORD-0452,6/8/2025,CUST-012,West,Accessories,Water Bottle,1,22,0,22,9,13
+ORD-0453,3/1/2025,CUST-095,South,Accessories,Backpack,5,60,0.15,255,160,95
+ORD-0454,3/3/2025,CUST-064,East,Electronics,Monitor,1,220,0,220,150,70
+ORD-0455,9/25/2025,CUST-096,East,Office Supplies,Pen Set,6,8,0,48,18,30
+ORD-0456,3/2/2025,CUST-068,North,Electronics,Wireless Mouse,7,28,0,196,84,112
+ORD-0457,5/15/2025,CUST-047,North,Electronics,Keyboard,8,55,0.1,396,224,172
+ORD-0458,9/13/2025,CUST-099,North,Furniture,Bookshelf,3,140,0,420,255,165
+ORD-0459,10/21/2025,CUST-110,North,Electronics,Monitor,1,220,0,220,150,70
+ORD-0460,5/6/2025,CUST-118,South,Electronics,Keyboard,6,55,0.05,313.5,168,145.5
+ORD-0461,4/2/2025,CUST-042,South,Electronics,Headphones,7,90,0,630,315,315
+ORD-0462,8/2/2025,CUST-048,North,Office Supplies,Printer Paper,2,25,0.1,45,28,17
+ORD-0463,9/15/2025,CUST-006,West,Electronics,Monitor,4,220,0.1,792,600,192
+ORD-0464,2/5/2025,CUST-012,West,Accessories,USB Hub,5,40,0,200,100,100
+ORD-0465,1/5/2025,CUST-101,East,Office Supplies,Pen Set,5,8,0.1,36,15,21
+ORD-0466,11/15/2025,CUST-064,South,Furniture,Desk Lamp,6,35,0.1,189,108,81
+ORD-0467,10/7/2025,CUST-004,South,Furniture,Desk,1,320,0.05,304,220,84
+ORD-0468,10/5/2025,CUST-098,West,Office Supplies,Notebook Pack,6,12,0,72,30,42
+ORD-0469,6/7/2025,CUST-063,North,Electronics,Monitor,4,220,0.05,836,600,236
+ORD-0470,3/14/2025,CUST-115,West,Office Supplies,Notebook Pack,1,12,0,12,5,7
+ORD-0471,12/25/2025,CUST-013,South,Office Supplies,Stapler,2,15,0.1,27,14,13
+ORD-0472,11/23/2025,CUST-085,South,Accessories,Backpack,1,60,0.05,57,32,25
+ORD-0473,5/2/2025,CUST-090,East,Office Supplies,Printer Paper,6,25,0.05,142.5,84,58.5
+ORD-0474,6/12/2025,CUST-026,South,Accessories,USB Hub,4,40,0,160,80,80
+ORD-0475,10/27/2025,CUST-058,West,Electronics,Monitor,2,220,0,440,300,140
+ORD-0476,6/10/2025,CUST-058,East,Accessories,Backpack,6,60,0,360,192,168
+ORD-0477,8/26/2025,CUST-104,East,Office Supplies,Notebook Pack,2,12,0,24,10,14
+ORD-0478,12/27/2025,CUST-012,South,Electronics,Monitor,6,220,0,1320,900,420
+ORD-0479,7/2/2025,CUST-105,South,Accessories,Backpack,5,60,0,300,160,140
+ORD-0480,1/16/2025,CUST-060,North,Accessories,Phone Stand,4,18,0,72,28,44
+ORD-0481,3/13/2025,CUST-017,South,Electronics,Laptop,1,850,0,850,650,200
+ORD-0482,7/25/2025,CUST-003,North,Office Supplies,Notebook Pack,5,12,0,60,25,35
+ORD-0483,4/12/2025,CUST-016,North,Accessories,Water Bottle,2,22,0,44,18,26
+ORD-0484,8/25/2025,CUST-051,West,Electronics,Monitor,7,220,0.15,1309,1050,259
+ORD-0485,1/16/2025,CUST-028,South,Accessories,Phone Stand,3,18,0,54,21,33
+ORD-0486,5/21/2025,CUST-079,South,Office Supplies,Stapler,3,15,0,45,21,24
+ORD-0487,11/28/2025,CUST-062,North,Office Supplies,Stapler,7,15,0.1,94.5,49,45.5
+ORD-0488,2/14/2025,CUST-026,South,Office Supplies,Stapler,3,15,0.05,42.75,21,21.75
+ORD-0489,11/19/2025,CUST-070,West,Electronics,Keyboard,6,55,0.05,313.5,168,145.5
+ORD-0490,6/26/2025,CUST-004,East,Office Supplies,Stapler,5,15,0,75,35,40
+ORD-0491,11/2/2025,CUST-104,West,Furniture,Office Chair,5,180,0,900,550,350
+ORD-0492,9/29/2025,CUST-032,South,Office Supplies,Pen Set,3,8,0,24,9,15
+ORD-0493,5/17/2025,CUST-120,South,Electronics,Monitor,7,220,0,1540,1050,490
+ORD-0494,4/1/2025,CUST-004,East,Furniture,Bookshelf,6,140,0.1,756,510,246
+ORD-0495,10/18/2025,CUST-040,South,Furniture,Desk,8,320,0.1,2304,1760,544
+ORD-0496,9/9/2025,CUST-078,South,Electronics,Laptop,1,850,0,850,650,200
+ORD-0497,1/11/2025,CUST-026,South,Accessories,Backpack,6,60,0.1,324,192,132
+ORD-0498,6/24/2025,CUST-019,South,Furniture,Bookshelf,1,140,0,140,85,55
+ORD-0499,2/26/2025,CUST-085,West,Office Supplies,Notebook Pack,6,12,0.15,61.2,30,31.2
+ORD-0500,10/28/2025,CUST-018,South,Electronics,Wireless Mouse,5,28,0,140,60,80
